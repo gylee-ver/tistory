@@ -1,0 +1,10 @@
+# 환경변수 설정 예시
+# 이 파일을 복사해서 .env 파일을 만드세요
+
+# OpenAI API 키 (필수)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# SerpAPI 키 (선택사항 - 웹검색 기능용)
+# 무료 계정: 월 100회 검색 가능
+# 가입: https://serpapi.com/
+SERPAPI_KEY=your_serpapi_key_here
